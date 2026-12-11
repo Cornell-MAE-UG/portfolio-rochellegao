@@ -15,7 +15,7 @@ permalink: /cv/
 #### Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical Engineering*  
-  GPA: 3.639/4.0 | Expected Graduation: May 2027
+  GPA: 3.66/4.0 | Expected Graduation: May 2027
 
 - **Summit High School**  
   *High School Diploma*  
