@@ -2,7 +2,7 @@
 layout: project
 title: Small-Scale Wind Turbine Blade Design
 description: Aerodynamic design, structural analysis, and experimental evaluation of a small-scale wind turbine.
-technologies: MATLAB, CAD Modeling, Wind Tunnel Testing
+technologies: [MATLAB, CAD Modeling, Wind Tunnel Testing]
 image: /assets/images/blade.jpeg
 ---
 
